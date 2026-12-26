@@ -17,10 +17,10 @@ I am an AI student in my 5th semester at Deggendorf Institute of Technology. I l
 ## Projects
 
 <p align="center">
-  <a href="https://github.com/jevintalaviya2004/Brewhub_Coffee"><img src="assets/brewhub-en.svg" width="400" alt="BrewHub: winner of the Bayerwald Hackathon 2026"></a>
-  <a href="https://github.com/jevintalaviya2004/Swisscom-AI-Chatbot"><img src="assets/voice-en.svg" width="400" alt="Swisscom AI Chatbot: voice chatbot with RAG"></a>
-  <a href="https://jevintalaviya2004.github.io"><img src="assets/salary-en.svg" width="400" alt="Salary Prediction: R² improved from 0.51 to 0.75"></a>
-  <a href="https://jevintalaviya2004.github.io"><img src="assets/sign-en.svg" width="400" alt="Sign Language Recognition: 85% test accuracy"></a>
+  <a href="https://github.com/jevintalaviya2004/Brewhub_Coffee"><img src="assets/brewhub-en.svg" width="360" alt="BrewHub: winner of the Bayerwald Hackathon 2026"></a>
+  <a href="https://github.com/jevintalaviya2004/Swisscom-AI-Chatbot"><img src="assets/voice-en.svg" width="360" alt="Swisscom AI Chatbot: voice chatbot with RAG"></a>
+  <a href="https://jevintalaviya2004.github.io"><img src="assets/salary-en.svg" width="360" alt="Salary Prediction: R² improved from 0.51 to 0.75"></a>
+  <a href="https://jevintalaviya2004.github.io"><img src="assets/sign-en.svg" width="360" alt="Sign Language Recognition: 85% test accuracy"></a>
 </p>
 
 <p align="center">BrewHub: <a href="https://github.com/jevintalaviya2004/Brewhub_Coffee">code</a>, <a href="https://brewhub-coffee.vercel.app">live app</a> &nbsp;·&nbsp; Swisscom AI Chatbot: <a href="https://github.com/jevintalaviya2004/Swisscom-AI-Chatbot">code</a> &nbsp;·&nbsp; More: <a href="https://jevintalaviya2004.github.io">portfolio</a></p>
@@ -28,10 +28,10 @@ I am an AI student in my 5th semester at Deggendorf Institute of Technology. I l
 ## Skills
 
 <p align="center">
-  <img src="assets/skills-ml-en.svg" width="400" alt="TensorFlow, Keras, scikit-learn, OpenCV, NumPy, pandas">
-  <img src="assets/skills-genai-en.svg" width="400" alt="OpenAI API, Gemini API, Claude API, n8n, RAG, Deepgram">
-  <img src="assets/skills-web-en.svg" width="400" alt="Python, FastAPI, React, JavaScript, Node.js, Socket.IO">
-  <img src="assets/skills-cloud-en.svg" width="400" alt="PostgreSQL, Supabase, SQLite, Docker, Vercel, CI/CD">
+  <img src="assets/skills-ml-en.svg" width="360" alt="TensorFlow, Keras, scikit-learn, OpenCV, NumPy, pandas">
+  <img src="assets/skills-genai-en.svg" width="360" alt="OpenAI API, Gemini API, Claude API, n8n, RAG, Deepgram">
+  <img src="assets/skills-web-en.svg" width="360" alt="Python, FastAPI, React, JavaScript, Node.js, Socket.IO">
+  <img src="assets/skills-cloud-en.svg" width="360" alt="PostgreSQL, Supabase, SQLite, Docker, Vercel, CI/CD">
 </p>
 
 ## Contributions

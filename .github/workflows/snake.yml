@@ -29,7 +29,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cd dist
+          # dist/ belongs to root (the action runs in a container), so work in a copy
+          mkdir "$RUNNER_TEMP/out"
+          cp dist/*.svg "$RUNNER_TEMP/out/"
+          cd "$RUNNER_TEMP/out"
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
